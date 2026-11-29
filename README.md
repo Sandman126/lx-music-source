@@ -8,39 +8,39 @@
 
 | 音源 | 链接 |
 |:-----|:-----|
-| 安妮独家音源 v5 | [anni-5.js](https://music.126413.xyz/优质/anni-5.js) |
-| 独家音源 v8 | [dujia-8.js](https://music.126413.xyz/优质/dujia-8.js) |
-| HelloWorld 音源 | [helloworld-260925.js](https://music.126413.xyz/优质/helloworld-260925.js) |
-| 回避聚合 v0.0.1 | [huibi-0.0.1.js](https://music.126413.xyz/优质/huibi-0.0.1.js) |
-| 裤佬SVIP音源 v3.0.0 | [kulao-3.0.0.js](https://music.126413.xyz/优质/kulao-3.0.0.js) |
-| 墨澜聚合音源 v2.3.8 | [molan-2.3.8.js](https://music.126413.xyz/优质/molan-2.3.8.js) |
-| 星海音乐源 v2.3.20 | [xinghai-2.3.20.js](https://music.126413.xyz/优质/xinghai-2.3.20.js) |
+| 回避聚合 (HuiBi Aggregate) 0.0.1 | [回避聚合V0.0.1.js](https://music.126413.xyz/优质/回避聚合V0.0.1.js) |
+| 墨澜聚合音源 2.3.8 | [墨澜音乐源v2.3.8.js](https://music.126413.xyz/优质/墨澜音乐源v2.3.8.js) |
+| 安妮独家音源 v5 | [安妮独家音源 v5.js](https://music.126413.xyz/优质/安妮独家音源 v5.js) |
+| 星海音乐源 v3.2.20 | [xinghai-music-sourcev2.3.20.js](https://music.126413.xyz/优质/xinghai-music-sourcev2.3.20.js) |
+| 独家音源 8 | [独家音源-v8.js](https://music.126413.xyz/优质/独家音源-v8.js) |
+| 𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ 260925 | [HelloWorld音源(中秋快乐).js](https://music.126413.xyz/优质/HelloWorld音源(中秋快乐).js) |
+| 👖裤佬SVIP音源(二改整合版) v3.0.0 | 2026-08-19 | [裤佬SVIP音源(二改整合版) v3.0.0.js](https://music.126413.xyz/优质/裤佬SVIP音源(二改整合版) v3.0.0.js) |
 
 ### 一般源
 
 | 音源 | 链接 |
 |:-----|:-----|
-| 聚合API接口 (CF) v3 | [api-cf-3.js](https://music.126413.xyz/一般/api-cf-3.js) |
-| aya 音源 v1.0.2 | [aya-1.0.2.js](https://music.126413.xyz/一般/aya-1.0.2.js) |
-| 非常刀 v5 | [feichangdao-5.js](https://music.126413.xyz/一般/feichangdao-5.js) |
-| fish_music v1.9.0 | [fish-music-1.9.0.js](https://music.126413.xyz/一般/fish-music-1.9.0.js) |
-| gdstudio 音乐源 v1.0.1 | [gdstudio-1.0.1.js](https://music.126413.xyz/一般/gdstudio-1.0.1.js) |
-| 幻音音源 v3 | [huanyin-3.js](https://music.126413.xyz/一般/huanyin-3.js) |
-| Huibq v1.2.0 | [huibq-1.2.0.js](https://music.126413.xyz/一般/huibq-1.2.0.js) |
-| HYWmusic 公益版 v1.2.0 | [hywmusic-1.2.0.js](https://music.126413.xyz/一般/hywmusic-1.2.0.js) |
-| 杰翔聚合音源 v2.3.0 | [jiexiang-2.3.0.js](https://music.126413.xyz/一般/jiexiang-2.3.0.js) |
-| 轻量音源 多源并行 | [lightweight-multisource.js](https://music.126413.xyz/一般/lightweight-multisource.js) |
-| 念心音源 v1.0.2 | [nianxin-1.0.2.js](https://music.126413.xyz/一般/nianxin-1.0.2.js) |
-| 全豆要聚合音源 v4.1 | [quandouyao-4.1.js](https://music.126413.xyz/一般/quandouyao-4.1.js) |
-| 收集の聚合接口 | [shouji-aggregate-1.0.0-beta.js](https://music.126413.xyz/一般/shouji-aggregate-1.0.0-beta.js) |
-| 稳定版音源 v1.0.3 | [stable-1.0.3.js](https://music.126413.xyz/一般/stable-1.0.3.js) |
-| 星澜聚合音源 v0.0.14 | [stellarwave-0.0.14.js](https://music.126413.xyz/一般/stellarwave-0.0.14.js) |
-| 星澜聚合音源 v4.0.2 | [stellarwave-4.0.2.js](https://music.126413.xyz/一般/stellarwave-4.0.2.js) |
-| 溯音音源 v1 | [suyin-1.js](https://music.126413.xyz/一般/suyin-1.js) |
-| 统一音乐源 v1.0.0 | [unified-1.0.0.js](https://music.126413.xyz/一般/unified-1.0.0.js) |
-| 西瓜聚合源 v1.40 | [xigua-1.40.js](https://music.126413.xyz/一般/xigua-1.40.js) |
-| 玉宁熙 Pro v1.2.5 | [yuningxi-1.2.5.js](https://music.126413.xyz/一般/yuningxi-1.2.5.js) |
-| 屿溪终章 v1 | [yuxi-1.js](https://music.126413.xyz/一般/yuxi-1.js) |
+| aya `https://t.me/aya_app_tool` v1.0.2 | [aya音源v1.0.2（QQ无法下载）.js](https://music.126413.xyz/一般/aya音源v1.0.2（QQ无法下载）.js) |
+| fish_music 1.9.0 | [fish-music1.9.0.js](https://music.126413.xyz/一般/fish-music1.9.0.js) |
+| gdstudio音乐源 1.0.1 | [gdstudio音乐源 v1.0.1（仅支持网易）.js](https://music.126413.xyz/一般/gdstudio音乐源 v1.0.1（仅支持网易）.js) |
+| Huibq_lxmusic源 v1.2.0 | [Huibq v1.2.0.js](https://music.126413.xyz/一般/Huibq v1.2.0.js) |
+| HYWmusic_公益版 v1.2.0 | [HYWmusic_公益版V1.2.0.js](https://music.126413.xyz/一般/HYWmusic_公益版V1.2.0.js) |
+| lx-玉宁熙-Pro v1.2.5 | [lx-玉宁熙1.2.5.js](https://music.126413.xyz/一般/lx-玉宁熙1.2.5.js) |
+| 全豆要[聚合音源] v4.1 | [全豆要-聚合音源-V4.1（酷狗挂了）.js](https://music.126413.xyz/一般/全豆要-聚合音源-V4.1（酷狗挂了）.js) |
+| 屿溪-终章（修复版） 0.1.0 | [屿溪终章修复V1.js](https://music.126413.xyz/一般/屿溪终章修复V1.js) |
+| 幻音音源 v3 | [幻音音源 v3.js](https://music.126413.xyz/一般/幻音音源 v3.js) |
+| 念心音源 1.0.2 | [念心音源 v1.0.2.js](https://music.126413.xyz/一般/念心音源 v1.0.2.js) |
+| 收集の聚合接口(LX版) 1.0.0-beta | [收集の聚合接口.js](https://music.126413.xyz/一般/收集の聚合接口.js) |
+| 新星澜音乐源 0.0.14 | [stellarwave-v0.0.14.js](https://music.126413.xyz/一般/stellarwave-v0.0.14.js) |
+| 星澜聚合音源 (StellarWave) v4.0.2 | [stellarwave-v4.0.2.js](https://music.126413.xyz/一般/stellarwave-v4.0.2.js) |
+| 杰翔聚合音源 2.3.0 | [杰翔聚合音源V2.3.0（QQ用不了）.js](https://music.126413.xyz/一般/杰翔聚合音源V2.3.0（QQ用不了）.js) |
+| 溯音音源 v1 | [溯音音源_v1.js](https://music.126413.xyz/一般/溯音音源_v1.js) |
+| 稳定版音源 v1.0.3 | [稳定版音源 v1.0.3.js](https://music.126413.xyz/一般/稳定版音源 v1.0.3.js) |
+| 统一音乐源 1.0.0 | [统一音乐源.js](https://music.126413.xyz/一般/统一音乐源.js) |
+| 聚合API接口 (CF) 3 | [聚合API接口 (CF) v3.js](https://music.126413.xyz/一般/聚合API接口 (CF) v3.js) |
+| 西瓜聚合源 v1.40 | [西瓜聚合.js](https://music.126413.xyz/一般/西瓜聚合.js) |
+| 轻量音源（四平台多源并行） 2.1.0 | [轻量音源_多源并行（酷我哇网易云无损+其他mp3）.js](https://music.126413.xyz/一般/轻量音源_多源并行（酷我哇网易云无损+其他mp3）.js) |
+| 非常刀 v5 | [非常刀 v5.js](https://music.126413.xyz/一般/非常刀 v5.js) |
 
 ### 经典源
 
