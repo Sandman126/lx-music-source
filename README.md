@@ -81,7 +81,7 @@ https://ghproxy.net/https://music.126413.xyz/guoyue/molan-2.3.4.js
 - [Huibq/keep-alive](https://github.com/Huibq/keep-alive/)
 - [LX 洛雪](https://www.lxmusic.cc/)
 - [ikun](https://github.com/lxmusics/lx-music-api-server)
-- [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-/releases)
+- [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-/releases) V261123
 
 ## 相关项目
 
