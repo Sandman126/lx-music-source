@@ -18,11 +18,19 @@
 https://music.126413.xyz/changqing/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/changqing/latest.js
+```
+
 <a id="feichangdao"></a>
 ### FeiChangDao
 
 ```
 https://music.126413.xyz/feichangdao/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/feichangdao/latest.js
 ```
 
 <a id="fish"></a>
@@ -32,11 +40,19 @@ https://music.126413.xyz/feichangdao/latest.js
 https://music.126413.xyz/fish/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/fish/latest.js
+```
+
 <a id="flower"></a>
 ### Flower
 
 ```
 https://music.126413.xyz/flower/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/flower/latest.js
 ```
 
 <a id="grass"></a>
@@ -46,11 +62,19 @@ https://music.126413.xyz/flower/latest.js
 https://music.126413.xyz/grass/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/grass/latest.js
+```
+
 <a id="helloworld"></a>
 ### HelloWorld
 
 ```
 https://music.126413.xyz/helloworld/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/helloworld/latest.js
 ```
 
 <a id="huanyin"></a>
@@ -60,11 +84,19 @@ https://music.126413.xyz/helloworld/latest.js
 https://music.126413.xyz/huanyin/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/huanyin/latest.js
+```
+
 <a id="huibq"></a>
 ### Huibq
 
 ```
 https://music.126413.xyz/huibq/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/huibq/latest.js
 ```
 
 <a id="hyw"></a>
@@ -74,11 +106,19 @@ https://music.126413.xyz/huibq/latest.js
 https://music.126413.xyz/hyw/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/hyw/latest.js
+```
+
 <a id="ikun"></a>
 ### ikun
 
 ```
 https://music.126413.xyz/ikun/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/ikun/latest.js
 ```
 
 <a id="jiexiang"></a>
@@ -88,11 +128,19 @@ https://music.126413.xyz/ikun/latest.js
 https://music.126413.xyz/jiexiang/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/jiexiang/latest.js
+```
+
 <a id="juhe"></a>
 ### JuheApi
 
 ```
 https://music.126413.xyz/juhe/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/juhe/latest.js
 ```
 
 <a id="qdy"></a>
@@ -102,11 +150,19 @@ https://music.126413.xyz/juhe/latest.js
 https://music.126413.xyz/qdy/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/qdy/latest.js
+```
+
 <a id="qingliang"></a>
 ### QingLiang
 
 ```
 https://music.126413.xyz/qingliang/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/qingliang/latest.js
 ```
 
 <a id="sixyin"></a>
@@ -116,11 +172,19 @@ https://music.126413.xyz/qingliang/latest.js
 https://music.126413.xyz/sixyin/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/sixyin/latest.js
+```
+
 <a id="suyin"></a>
 ### SuYin
 
 ```
 https://music.126413.xyz/suyin/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/suyin/latest.js
 ```
 
 <a id="xinghai"></a>
@@ -130,11 +194,19 @@ https://music.126413.xyz/suyin/latest.js
 https://music.126413.xyz/xinghai/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/xinghai/latest.js
+```
+
 <a id="xinglan"></a>
 ### XingLan
 
 ```
 https://music.126413.xyz/xinglan/latest.js
+```
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/xinglan/latest.js
 ```
 
 <a id="yuningxi"></a>
@@ -144,9 +216,13 @@ https://music.126413.xyz/xinglan/latest.js
 https://music.126413.xyz/yuningxi/latest.js
 ```
 
+```
+https://gh-proxy.org/raw.githubusercontent.com/Sandman126/lx-music-source/main/yuningxi/latest.js
+```
+
 ## 音源可用性
 
-<img alt="音源可用性检测结果" src="https://raw.githubusercontent.com/pdone/lx-music-source/health-status/status.svg" />
+<img alt="音源可用性检测结果" src="https://raw.githubusercontent.com/Sandman126/lx-music-source/health-status/status.svg" />
 
 每日 01:00（北京时间）检测一次；仅在检测状态发生变化时更新图片，报告与探测状态存放于 `health-status` 分支。
 
@@ -174,5 +250,5 @@ https://music.126413.xyz/yuningxi/latest.js
 ## Stargazers Over Time
 
 <a href="https://github.com/pdone/lx-music-source/tree/star-history">
-  <img alt="Star History Chart" src="https://raw.githubusercontent.com/pdone/lx-music-source/star-history/star-history.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Sandman126/lx-music-source/star-history/star-history.svg" />
 </a>

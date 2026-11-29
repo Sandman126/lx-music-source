@@ -59,7 +59,7 @@ jobs:
         if: ${{ github.event.inputs.mode != 'init' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OWNER: pdone
+          OWNER: Sandman126
           REPO: lx-music-source
         run: |
           node "$GITHUB_WORKSPACE/main-src/.github/star-history/generate-star-history.mjs"
@@ -69,7 +69,7 @@ jobs:
         if: ${{ github.event.inputs.mode == 'init' }}
         env:
           STAR_HISTORY_TOKEN: ${{ secrets.STAR_HISTORY_TOKEN }}
-          OWNER: pdone
+          OWNER: Sandman126
           REPO: lx-music-source
         run: |
           node "$GITHUB_WORKSPACE/main-src/.github/star-history/init-star-history.mjs"
