@@ -61,7 +61,7 @@
 若链接无法访问，可在原地址前拼接任一加速前缀：
 
 ```
-https://ghproxy.net/https://music.126413.xyz/guoyue/molan-2.3.4.js
+https://ghproxy.net/https://music.126413.xyz/优质/墨澜音乐源v2.3.8.js
 ```
 
 <details>
