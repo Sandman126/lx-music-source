@@ -14,7 +14,7 @@
 | 星海音乐源 v3.2.20 | [xinghai-music-sourcev2.3.20.js](https://music.126413.xyz/优质/xinghai-music-sourcev2.3.20.js) |
 | 独家音源 8 | [独家音源-v8.js](https://music.126413.xyz/优质/独家音源-v8.js) |
 | 𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ 260925 | [HelloWorld音源(中秋快乐).js](https://music.126413.xyz/优质/HelloWorld音源(中秋快乐).js) |
-| 👖裤佬SVIP音源(二改整合版) v3.0.0 | 2026-08-19 | [裤佬SVIP音源(二改整合版) v3.0.0.js](https://music.126413.xyz/优质/裤佬SVIP音源(二改整合版) v3.0.0.js) |
+| 👖裤佬SVIP音源(二改整合版) v3.0.0 | [裤佬SVIP音源(二改整合版) v3.0.0.js](https://music.126413.xyz/优质/裤佬SVIP音源(二改整合版) v3.0.0.js) |
 
 ### 一般源
 
