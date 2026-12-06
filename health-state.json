@@ -53,7 +53,7 @@
     "api.bileizhen.top": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "api.bugpk.com": {
       "consecutive_failures": 0,
@@ -181,9 +181,9 @@
       "last_status": "可用"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 2,
-      "last_error": "timeout",
-      "last_status": "失效"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "异常"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -201,9 +201,9 @@
       "last_status": "可用"
     },
     "music-api.gdstudio.xyz": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "music-dl.sayqz.com": {
       "consecutive_failures": 2,
@@ -267,7 +267,7 @@
     },
     "wyapi.toubiec.cn": {
       "consecutive_failures": 2,
-      "last_error": "timeout",
+      "last_error": "dns_nxdomain",
       "last_status": "失效"
     },
     "yinyue.haitangw.net": {
@@ -281,9 +281,9 @@
       "last_status": "可用"
     },
     "yy1.zddyr.top": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "zddyr.top": {
       "consecutive_failures": 0,
@@ -291,9 +291,9 @@
       "last_status": "可用"
     },
     "zrcdy.dpdns.org": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     }
   },
   "sources": {
@@ -304,7 +304,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "失效",
+    "huibq": "异常",
     "hyw": "可用",
     "jiexiang": "可用",
     "juhe": "异常",
@@ -314,5 +314,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-06 04:01"
+  "updated_at": "2026-12-07 07:08"
 }
