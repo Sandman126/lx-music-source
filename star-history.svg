@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Star History">
 <title>Star History for Sandman126/lx-music-source</title>
-<desc>从 2026-11-29 到 2026-12-05，star 数从 0 增长到 0</desc>
+<desc>从 2026-11-29 到 2026-12-06，star 数从 0 增长到 0</desc>
 <style>
   .bg { fill: #ffffff; }
   .grid { stroke: #e5e7eb; stroke-width: 1; }
@@ -37,18 +37,20 @@
 <text class="tlabel" x="54" y="40.00" text-anchor="end">1</text>
 <text class="tlabel" x="54" y="40.00" text-anchor="end">1</text>
 <line class="axis" x1="64" y1="272" x2="1168" y2="272"/>
-<path class="area" d="M 64.00 272.00 L 64.00 272.00 L 284.80 272.00 L 505.60 272.00 L 726.40 272.00 L 947.20 272.00 L 1168.00 272.00 L 1168.00 272.00 Z"/>
-<path class="line" d="M 64.00 272.00 L 284.80 272.00 L 505.60 272.00 L 726.40 272.00 L 947.20 272.00 L 1168.00 272.00"/>
+<path class="area" d="M 64.00 272.00 L 64.00 272.00 L 248.00 272.00 L 432.00 272.00 L 616.00 272.00 L 800.00 272.00 L 984.00 272.00 L 1168.00 272.00 L 1168.00 272.00 Z"/>
+<path class="line" d="M 64.00 272.00 L 248.00 272.00 L 432.00 272.00 L 616.00 272.00 L 800.00 272.00 L 984.00 272.00 L 1168.00 272.00"/>
 <circle class="dot" cx="64.00" cy="272.00" r="2.5"/>
-<circle class="dot" cx="284.80" cy="272.00" r="2.5"/>
-<circle class="dot" cx="505.60" cy="272.00" r="2.5"/>
-<circle class="dot" cx="726.40" cy="272.00" r="2.5"/>
-<circle class="dot" cx="947.20" cy="272.00" r="2.5"/>
+<circle class="dot" cx="248.00" cy="272.00" r="2.5"/>
+<circle class="dot" cx="432.00" cy="272.00" r="2.5"/>
+<circle class="dot" cx="616.00" cy="272.00" r="2.5"/>
+<circle class="dot" cx="800.00" cy="272.00" r="2.5"/>
+<circle class="dot" cx="984.00" cy="272.00" r="2.5"/>
 <circle class="dot" cx="1168.00" cy="272.00" r="2.5"/>
 <text class="tlabel" x="64.00" y="294" text-anchor="middle">2026-11-29</text>
-<text class="tlabel" x="284.80" y="294" text-anchor="middle">11-30</text>
-<text class="tlabel" x="505.60" y="294" text-anchor="middle">12-01</text>
-<text class="tlabel" x="726.40" y="294" text-anchor="middle">12-02</text>
-<text class="tlabel" x="947.20" y="294" text-anchor="middle">12-04</text>
-<text class="tlabel" x="1168.00" y="294" text-anchor="middle">2026-12-05</text>
+<text class="tlabel" x="248.00" y="294" text-anchor="middle">11-30</text>
+<text class="tlabel" x="432.00" y="294" text-anchor="middle">12-01</text>
+<text class="tlabel" x="616.00" y="294" text-anchor="middle">12-02</text>
+<text class="tlabel" x="800.00" y="294" text-anchor="middle">12-04</text>
+<text class="tlabel" x="984.00" y="294" text-anchor="middle">12-05</text>
+<text class="tlabel" x="1168.00" y="294" text-anchor="middle">2026-12-06</text>
 </svg>
